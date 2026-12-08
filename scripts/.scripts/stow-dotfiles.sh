@@ -8,7 +8,7 @@ isMac() {
     [ "$platform" == "Darwin" ]
 }
 
-macDotfiles="fig"
+macDotfiles="fig launchd"
 linuxDotfiles=""
 dotfiles="zsh scripts vim tmux"
 
